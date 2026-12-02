@@ -1,0 +1,351 @@
+area_feat,room_type_feat,accommodates_num,cal_avail_days,cal_avail_ratio,target_restrictive_winter
+Arco,Entire home/apt,3,105,0.2876712328767123,1
+Arco,Entire home/apt,4,241,0.6602739726027397,0
+Pinzolo,Entire home/apt,4,148,0.4054794520547945,1
+Levico Terme,Entire home/apt,3,202,0.5534246575342465,0
+Trento,Hotel room,1,126,0.3452054794520548,0
+Malè,Private room,2,342,0.936986301369863,0
+Pinzolo,Entire home/apt,8,174,0.4767123287671233,0
+Moena,Entire home/apt,6,209,0.5726027397260274,1
+Rovereto,Entire home/apt,2,279,0.7643835616438356,1
+Moena,Entire home/apt,4,143,0.3917808219178082,0
+Pinzolo,Hotel room,2,201,0.5506849315068493,0
+Moena,Entire home/apt,3,216,0.5917808219178082,1
+Riva del Garda,Private room,2,149,0.40821917808219177,0
+Canazei,Entire home/apt,3,69,0.18904109589041096,0
+Rovereto,Private room,2,246,0.673972602739726,1
+Moena,Entire home/apt,4,200,0.547945205479452,1
+Pinzolo,Entire home/apt,2,335,0.9178082191780822,0
+Molveno,Private room,2,95,0.2602739726027397,0
+Moena,Hotel room,4,181,0.4958904109589041,0
+Campitello di Fassa,Private room,2,84,0.23013698630136986,0
+Pinzolo,Entire home/apt,4,226,0.6191780821917808,1
+Andalo,Entire home/apt,6,327,0.8958904109589041,1
+Moena,Entire home/apt,5,257,0.7041095890410959,0
+Predazzo,Entire home/apt,6,206,0.5643835616438356,1
+Malè,Hotel room,2,220,0.6027397260273972,0
+Cavalese,Entire home/apt,6,30,0.0821917808219178,1
+Molveno,Hotel room,2,258,0.7068493150684931,0
+Moena,Entire home/apt,2,152,0.41643835616438357,0
+Predazzo,Entire home/apt,2,151,0.4136986301369863,1
+Madonna di Campiglio,Entire home/apt,2,200,0.547945205479452,1
+Riva del Garda,Entire home/apt,4,302,0.8273972602739726,0
+Cavalese,Entire home/apt,4,243,0.6657534246575343,1
+Pellizzano,Entire home/apt,3,206,0.5643835616438356,0
+Moena,Entire home/apt,4,199,0.5452054794520548,0
+Levico Terme,Entire home/apt,3,35,0.0958904109589041,0
+Pergine Valsugana,Private room,2,213,0.5835616438356165,0
+Arco,Private room,1,199,0.5452054794520548,0
+Arco,Entire home/apt,6,192,0.5260273972602739,0
+Predazzo,Entire home/apt,2,177,0.4849315068493151,1
+Pergine Valsugana,Private room,2,114,0.31232876712328766,0
+Canazei,Entire home/apt,4,133,0.3643835616438356,1
+Cavalese,Entire home/apt,4,231,0.6328767123287671,1
+Pellizzano,Entire home/apt,6,96,0.26301369863013696,1
+Riva del Garda,Entire home/apt,8,124,0.33972602739726027,1
+Rovereto,Entire home/apt,4,263,0.7205479452054795,1
+Campitello di Fassa,Entire home/apt,5,244,0.6684931506849315,1
+Pergine Valsugana,Entire home/apt,2,353,0.9671232876712329,0
+Pozza di Fassa,Entire home/apt,6,174,0.4767123287671233,0
+Pozza di Fassa,Entire home/apt,3,145,0.3972602739726027,1
+Pinzolo,Private room,2,226,0.6191780821917808,0
+San Martino di Castrozza,Entire home/apt,4,198,0.5424657534246575,1
+Madonna di Campiglio,Entire home/apt,4,220,0.6027397260273972,1
+Rovereto,Entire home/apt,4,138,0.3780821917808219,1
+Pinzolo,Entire home/apt,4,265,0.726027397260274,1
+Campitello di Fassa,Entire home/apt,2,115,0.3150684931506849,0
+Pergine Valsugana,Entire home/apt,3,145,0.3972602739726027,0
+Pinzolo,Entire home/apt,8,249,0.6821917808219178,1
+Levico Terme,Private room,2,169,0.46301369863013697,0
+Canazei,Entire home/apt,4,244,0.6684931506849315,1
+Levico Terme,Entire home/apt,4,184,0.5041095890410959,0
+Malè,Private room,2,169,0.46301369863013697,0
+Levico Terme,Hotel room,2,200,0.547945205479452,0
+Molveno,Private room,2,186,0.5095890410958904,0
+Folgarida,Entire home/apt,4,246,0.673972602739726,1
+Levico Terme,Entire home/apt,3,299,0.8191780821917808,0
+San Martino di Castrozza,Entire home/apt,8,134,0.36712328767123287,1
+Madonna di Campiglio,Private room,1,204,0.5589041095890411,1
+Pergine Valsugana,Entire home/apt,6,282,0.7726027397260274,1
+Predazzo,Private room,1,122,0.33424657534246577,0
+Andalo,Entire home/apt,5,245,0.6712328767123288,1
+Rovereto,Entire home/apt,6,227,0.6219178082191781,0
+Rovereto,Entire home/apt,4,309,0.8465753424657534,1
+Rovereto,Entire home/apt,4,292,0.8,0
+Campitello di Fassa,Private room,2,122,0.33424657534246577,0
+Trento,Entire home/apt,8,261,0.7150684931506849,1
+Arco,Entire home/apt,4,296,0.810958904109589,0
+Predazzo,Private room,2,245,0.6712328767123288,1
+Pinzolo,Private room,3,272,0.7452054794520548,1
+Riva del Garda,Entire home/apt,4,143,0.3917808219178082,0
+Predazzo,Entire home/apt,4,180,0.4931506849315068,1
+San Martino di Castrozza,Entire home/apt,3,34,0.09315068493150686,1
+Malè,Private room,2,323,0.8849315068493151,0
+Folgarida,Entire home/apt,2,295,0.8082191780821918,1
+Pinzolo,Entire home/apt,4,156,0.4273972602739726,0
+Andalo,Entire home/apt,2,120,0.3287671232876712,0
+Molveno,Entire home/apt,3,193,0.5287671232876713,1
+Madonna di Campiglio,Entire home/apt,4,46,0.12602739726027398,1
+Pellizzano,Entire home/apt,3,169,0.46301369863013697,0
+Arco,Entire home/apt,6,179,0.4904109589041096,1
+Pergine Valsugana,Private room,3,132,0.36164383561643837,1
+San Martino di Castrozza,Entire home/apt,8,201,0.5506849315068493,1
+Levico Terme,Entire home/apt,4,90,0.2465753424657534,1
+Trento,Entire home/apt,6,283,0.7753424657534247,1
+Predazzo,Entire home/apt,5,56,0.15342465753424658,0
+Cavalese,Private room,1,269,0.736986301369863,1
+San Martino di Castrozza,Entire home/apt,5,285,0.7808219178082192,0
+Pozza di Fassa,Entire home/apt,5,79,0.21643835616438356,1
+Madonna di Campiglio,Entire home/apt,4,168,0.4602739726027397,1
+Moena,Entire home/apt,5,278,0.7616438356164383,1
+Levico Terme,Entire home/apt,2,229,0.6273972602739726,0
+San Martino di Castrozza,Entire home/apt,4,321,0.8794520547945206,1
+Moena,Entire home/apt,5,208,0.5698630136986301,1
+Cavalese,Entire home/apt,4,169,0.46301369863013697,1
+Levico Terme,Entire home/apt,2,136,0.3726027397260274,0
+Andalo,Entire home/apt,4,212,0.5808219178082191,0
+Arco,Entire home/apt,4,201,0.5506849315068493,1
+Pellizzano,Entire home/apt,4,232,0.6356164383561644,0
+Predazzo,Entire home/apt,4,108,0.2958904109589041,0
+Levico Terme,Private room,2,221,0.6054794520547945,0
+Arco,Entire home/apt,6,264,0.7232876712328767,0
+Levico Terme,Entire home/apt,4,127,0.34794520547945207,0
+Pergine Valsugana,Private room,1,235,0.6438356164383562,0
+Madonna di Campiglio,Entire home/apt,5,216,0.5917808219178082,1
+Molveno,Entire home/apt,2,148,0.4054794520547945,0
+Levico Terme,Private room,2,265,0.726027397260274,0
+Moena,Entire home/apt,3,208,0.5698630136986301,0
+Riva del Garda,Entire home/apt,2,130,0.3561643835616438,0
+Pozza di Fassa,Entire home/apt,4,197,0.5397260273972603,1
+Malè,Private room,1,96,0.26301369863013696,0
+Folgarida,Entire home/apt,3,294,0.8054794520547945,1
+Rovereto,Entire home/apt,8,232,0.6356164383561644,1
+Pinzolo,Entire home/apt,5,301,0.8246575342465754,1
+Canazei,Entire home/apt,2,322,0.8821917808219178,0
+San Martino di Castrozza,Entire home/apt,3,151,0.4136986301369863,0
+Cavalese,Private room,1,160,0.4383561643835616,0
+Predazzo,Entire home/apt,2,127,0.34794520547945207,1
+Riva del Garda,Entire home/apt,3,198,0.5424657534246575,1
+Rovereto,Entire home/apt,3,103,0.2821917808219178,0
+Folgarida,Entire home/apt,4,268,0.7342465753424657,1
+Pozza di Fassa,Hotel room,1,245,0.6712328767123288,0
+Folgarida,Private room,2,226,0.6191780821917808,0
+Pinzolo,Private room,2,153,0.4191780821917808,1
+Andalo,Entire home/apt,4,221,0.6054794520547945,1
+San Martino di Castrozza,Entire home/apt,4,141,0.3863013698630137,0
+Rovereto,Entire home/apt,3,258,0.7068493150684931,0
+San Martino di Castrozza,Entire home/apt,4,293,0.8027397260273973,1
+Pergine Valsugana,Entire home/apt,2,295,0.8082191780821918,0
+Malè,Entire home/apt,5,260,0.7123287671232876,0
+Riva del Garda,Hotel room,1,294,0.8054794520547945,0
+Arco,Private room,2,168,0.4602739726027397,0
+Arco,Hotel room,1,260,0.7123287671232876,0
+Malè,Private room,1,177,0.4849315068493151,0
+Trento,Entire home/apt,4,253,0.6931506849315069,1
+Trento,Entire home/apt,4,196,0.536986301369863,1
+Campitello di Fassa,Entire home/apt,4,261,0.7150684931506849,1
+Molveno,Entire home/apt,4,202,0.5534246575342465,1
+Arco,Entire home/apt,4,100,0.273972602739726,0
+Canazei,Entire home/apt,5,316,0.8657534246575342,1
+Moena,Entire home/apt,4,162,0.4438356164383562,1
+San Martino di Castrozza,Hotel room,2,205,0.5616438356164384,1
+Arco,Entire home/apt,2,184,0.5041095890410959,0
+Arco,Entire home/apt,4,197,0.5397260273972603,0
+Pergine Valsugana,Entire home/apt,5,204,0.5589041095890411,1
+Andalo,Hotel room,4,161,0.4410958904109589,1
+Arco,Private room,1,174,0.4767123287671233,0
+San Martino di Castrozza,Entire home/apt,2,135,0.3698630136986301,1
+Trento,Private room,2,309,0.8465753424657534,0
+Predazzo,Entire home/apt,5,317,0.8684931506849315,0
+Pozza di Fassa,Entire home/apt,5,195,0.5342465753424658,1
+Levico Terme,Private room,2,44,0.12054794520547946,1
+Rovereto,Entire home/apt,3,303,0.8301369863013699,0
+Andalo,Entire home/apt,5,323,0.8849315068493151,0
+Trento,Entire home/apt,2,171,0.4684931506849315,0
+Campitello di Fassa,Entire home/apt,6,55,0.1506849315068493,1
+Pinzolo,Entire home/apt,6,247,0.6767123287671233,1
+Pellizzano,Private room,2,122,0.33424657534246577,0
+Campitello di Fassa,Entire home/apt,2,175,0.4794520547945205,1
+Canazei,Entire home/apt,8,191,0.5232876712328767,1
+Malè,Entire home/apt,3,211,0.5780821917808219,0
+San Martino di Castrozza,Entire home/apt,5,218,0.5972602739726027,1
+Riva del Garda,Private room,2,94,0.25753424657534246,0
+Cavalese,Entire home/apt,4,61,0.16712328767123288,0
+Folgarida,Entire home/apt,4,123,0.336986301369863,1
+Madonna di Campiglio,Entire home/apt,4,328,0.8986301369863013,1
+Campitello di Fassa,Entire home/apt,5,233,0.6383561643835617,1
+Pergine Valsugana,Entire home/apt,4,162,0.4438356164383562,0
+Canazei,Private room,2,179,0.4904109589041096,1
+Molveno,Entire home/apt,5,157,0.4301369863013699,0
+Pozza di Fassa,Entire home/apt,4,154,0.42191780821917807,0
+Arco,Entire home/apt,5,182,0.4986301369863014,0
+Rovereto,Entire home/apt,4,106,0.29041095890410956,1
+Rovereto,Entire home/apt,8,220,0.6027397260273972,0
+Malè,Hotel room,4,251,0.6876712328767123,0
+Folgarida,Entire home/apt,5,259,0.7095890410958904,1
+Campitello di Fassa,Entire home/apt,2,147,0.40273972602739727,0
+Malè,Entire home/apt,5,162,0.4438356164383562,0
+San Martino di Castrozza,Entire home/apt,4,202,0.5534246575342465,1
+Canazei,Hotel room,2,181,0.4958904109589041,0
+Cavalese,Entire home/apt,2,138,0.3780821917808219,0
+San Martino di Castrozza,Entire home/apt,4,180,0.4931506849315068,1
+Andalo,Entire home/apt,2,44,0.12054794520547946,1
+Pellizzano,Entire home/apt,4,195,0.5342465753424658,1
+Moena,Private room,1,314,0.8602739726027397,0
+Trento,Entire home/apt,3,190,0.5205479452054794,0
+Canazei,Entire home/apt,2,212,0.5808219178082191,0
+Rovereto,Entire home/apt,4,268,0.7342465753424657,1
+Arco,Entire home/apt,2,278,0.7616438356164383,0
+Andalo,Entire home/apt,3,171,0.4684931506849315,0
+Campitello di Fassa,Entire home/apt,5,214,0.5863013698630137,1
+Pergine Valsugana,Entire home/apt,3,214,0.5863013698630137,0
+Predazzo,Entire home/apt,8,208,0.5698630136986301,1
+Arco,Entire home/apt,4,194,0.5315068493150685,1
+Trento,Entire home/apt,3,237,0.6493150684931507,1
+Riva del Garda,Entire home/apt,6,350,0.958904109589041,1
+Folgarida,Private room,2,33,0.09041095890410959,1
+Pozza di Fassa,Entire home/apt,4,195,0.5342465753424658,1
+Cavalese,Private room,2,167,0.4575342465753425,1
+Riva del Garda,Entire home/apt,3,257,0.7041095890410959,1
+Trento,Entire home/apt,2,140,0.3835616438356164,0
+Predazzo,Entire home/apt,5,195,0.5342465753424658,1
+Campitello di Fassa,Private room,2,207,0.5671232876712329,1
+Trento,Private room,3,184,0.5041095890410959,0
+Madonna di Campiglio,Entire home/apt,4,205,0.5616438356164384,1
+San Martino di Castrozza,Entire home/apt,4,183,0.5013698630136987,1
+Levico Terme,Private room,1,144,0.39452054794520547,0
+Rovereto,Private room,2,218,0.5972602739726027,0
+Campitello di Fassa,Private room,2,239,0.6547945205479452,1
+Predazzo,Entire home/apt,2,121,0.3315068493150685,1
+Pinzolo,Entire home/apt,4,96,0.26301369863013696,1
+Folgarida,Entire home/apt,2,127,0.34794520547945207,1
+Pergine Valsugana,Private room,2,229,0.6273972602739726,0
+San Martino di Castrozza,Hotel room,2,294,0.8054794520547945,1
+Pinzolo,Entire home/apt,2,159,0.43561643835616437,0
+Campitello di Fassa,Private room,2,100,0.273972602739726,0
+Campitello di Fassa,Entire home/apt,3,267,0.7315068493150685,0
+Pellizzano,Entire home/apt,4,302,0.8273972602739726,1
+Madonna di Campiglio,Entire home/apt,5,282,0.7726027397260274,1
+Pellizzano,Entire home/apt,4,89,0.24383561643835616,1
+Campitello di Fassa,Private room,2,36,0.09863013698630137,1
+Pinzolo,Entire home/apt,3,292,0.8,1
+Pozza di Fassa,Entire home/apt,5,189,0.5178082191780822,1
+Molveno,Hotel room,1,170,0.4657534246575342,0
+Molveno,Private room,1,340,0.9315068493150684,0
+Pergine Valsugana,Entire home/apt,4,62,0.16986301369863013,1
+Rovereto,Entire home/apt,6,165,0.4520547945205479,1
+Canazei,Entire home/apt,6,78,0.2136986301369863,1
+Malè,Entire home/apt,2,245,0.6712328767123288,0
+Levico Terme,Entire home/apt,3,225,0.6164383561643836,0
+Rovereto,Entire home/apt,8,161,0.4410958904109589,0
+Arco,Private room,1,237,0.6493150684931507,1
+Andalo,Hotel room,1,116,0.3178082191780822,0
+Arco,Entire home/apt,4,297,0.8136986301369863,0
+Pellizzano,Hotel room,4,96,0.26301369863013696,0
+Rovereto,Entire home/apt,2,286,0.7835616438356164,0
+Molveno,Entire home/apt,4,263,0.7205479452054795,0
+Rovereto,Entire home/apt,4,128,0.3506849315068493,0
+Canazei,Entire home/apt,4,163,0.4465753424657534,1
+Pergine Valsugana,Entire home/apt,2,183,0.5013698630136987,0
+Moena,Entire home/apt,4,266,0.7287671232876712,1
+Molveno,Entire home/apt,3,226,0.6191780821917808,0
+Rovereto,Hotel room,2,167,0.4575342465753425,0
+Pozza di Fassa,Entire home/apt,4,130,0.3561643835616438,1
+Malè,Shared room,4,248,0.6794520547945205,0
+Levico Terme,Entire home/apt,6,274,0.7506849315068493,0
+Pergine Valsugana,Entire home/apt,4,142,0.38904109589041097,0
+Madonna di Campiglio,Private room,2,155,0.4246575342465753,0
+Pellizzano,Entire home/apt,8,209,0.5726027397260274,0
+Pellizzano,Entire home/apt,4,168,0.4602739726027397,1
+Riva del Garda,Hotel room,1,265,0.726027397260274,1
+Folgarida,Entire home/apt,6,223,0.6109589041095891,0
+Cavalese,Entire home/apt,4,107,0.29315068493150687,1
+Moena,Entire home/apt,4,45,0.1232876712328767,1
+Folgarida,Entire home/apt,4,53,0.14520547945205478,1
+Trento,Entire home/apt,4,218,0.5972602739726027,0
+Arco,Private room,2,224,0.6136986301369863,0
+Malè,Entire home/apt,2,258,0.7068493150684931,0
+Pozza di Fassa,Entire home/apt,6,280,0.7671232876712328,1
+Trento,Hotel room,4,151,0.4136986301369863,0
+Predazzo,Entire home/apt,2,194,0.5315068493150685,0
+Riva del Garda,Entire home/apt,4,108,0.2958904109589041,0
+Andalo,Entire home/apt,8,151,0.4136986301369863,1
+Malè,Private room,2,230,0.6301369863013698,0
+Pergine Valsugana,Entire home/apt,5,260,0.7123287671232876,1
+Molveno,Entire home/apt,3,106,0.29041095890410956,0
+Cavalese,Entire home/apt,4,124,0.33972602739726027,1
+Riva del Garda,Entire home/apt,2,112,0.30684931506849317,0
+Madonna di Campiglio,Entire home/apt,5,320,0.8767123287671232,0
+Campitello di Fassa,Entire home/apt,2,94,0.25753424657534246,0
+Folgarida,Entire home/apt,4,185,0.5068493150684932,1
+Rovereto,Entire home/apt,5,95,0.2602739726027397,1
+Folgarida,Private room,2,214,0.5863013698630137,0
+Molveno,Private room,2,339,0.9287671232876712,0
+Levico Terme,Entire home/apt,3,209,0.5726027397260274,0
+Rovereto,Entire home/apt,4,193,0.5287671232876713,0
+Trento,Entire home/apt,3,284,0.7780821917808219,1
+Pellizzano,Entire home/apt,3,135,0.3698630136986301,1
+Predazzo,Private room,2,219,0.6,1
+Cavalese,Entire home/apt,4,325,0.8904109589041096,1
+Malè,Private room,2,141,0.3863013698630137,0
+Campitello di Fassa,Hotel room,4,329,0.9013698630136986,1
+Molveno,Entire home/apt,6,35,0.0958904109589041,0
+Moena,Entire home/apt,6,94,0.25753424657534246,1
+Pozza di Fassa,Private room,2,270,0.7397260273972602,1
+Madonna di Campiglio,Entire home/apt,5,215,0.589041095890411,0
+Pellizzano,Entire home/apt,5,222,0.6082191780821918,1
+Arco,Entire home/apt,8,297,0.8136986301369863,0
+Trento,Entire home/apt,4,152,0.41643835616438357,0
+Predazzo,Entire home/apt,2,126,0.3452054794520548,1
+Folgarida,Private room,2,112,0.30684931506849317,1
+Malè,Entire home/apt,6,264,0.7232876712328767,0
+Molveno,Entire home/apt,3,143,0.3917808219178082,1
+Canazei,Private room,3,224,0.6136986301369863,0
+Levico Terme,Entire home/apt,5,157,0.4301369863013699,0
+Predazzo,Entire home/apt,2,182,0.4986301369863014,0
+Moena,Entire home/apt,4,135,0.3698630136986301,1
+Canazei,Hotel room,4,161,0.4410958904109589,1
+Molveno,Entire home/apt,6,174,0.4767123287671233,0
+Campitello di Fassa,Entire home/apt,4,257,0.7041095890410959,1
+Predazzo,Entire home/apt,4,298,0.8164383561643835,1
+Cavalese,Private room,2,175,0.4794520547945205,1
+Madonna di Campiglio,Entire home/apt,3,324,0.8876712328767123,1
+Andalo,Shared room,1,333,0.9123287671232877,0
+Molveno,Hotel room,2,109,0.29863013698630136,0
+Campitello di Fassa,Entire home/apt,6,245,0.6712328767123288,0
+Campitello di Fassa,Entire home/apt,6,189,0.5178082191780822,1
+Campitello di Fassa,Entire home/apt,8,311,0.852054794520548,1
+Pellizzano,Private room,3,181,0.4958904109589041,0
+Pinzolo,Entire home/apt,6,239,0.6547945205479452,1
+Pozza di Fassa,Private room,2,115,0.3150684931506849,1
+Arco,Entire home/apt,6,217,0.5945205479452055,0
+Andalo,Entire home/apt,3,230,0.6301369863013698,0
+Malè,Entire home/apt,4,116,0.3178082191780822,0
+Pergine Valsugana,Entire home/apt,3,128,0.3506849315068493,0
+Pergine Valsugana,Entire home/apt,4,149,0.40821917808219177,0
+Arco,Entire home/apt,3,201,0.5506849315068493,0
+Madonna di Campiglio,Private room,1,251,0.6876712328767123,1
+Arco,Entire home/apt,5,250,0.684931506849315,0
+Malè,Entire home/apt,4,306,0.8383561643835616,0
+Levico Terme,Entire home/apt,4,34,0.09315068493150686,1
+Folgarida,Entire home/apt,4,164,0.44931506849315067,1
+Levico Terme,Entire home/apt,4,193,0.5287671232876713,1
+Campitello di Fassa,Entire home/apt,8,169,0.46301369863013697,1
+Riva del Garda,Private room,2,137,0.37534246575342467,0
+Riva del Garda,Entire home/apt,2,335,0.9178082191780822,1
+Rovereto,Entire home/apt,4,211,0.5780821917808219,1
+Pellizzano,Entire home/apt,5,98,0.2684931506849315,1
+Cavalese,Entire home/apt,4,158,0.4328767123287671,1
+Pellizzano,Entire home/apt,6,160,0.4383561643835616,1
+Pinzolo,Entire home/apt,2,42,0.11506849315068493,0
+San Martino di Castrozza,Entire home/apt,4,165,0.4520547945205479,0
+Rovereto,Entire home/apt,4,220,0.6027397260273972,1
+Molveno,Entire home/apt,2,265,0.726027397260274,0
+Moena,Private room,2,176,0.4821917808219178,1
+Pozza di Fassa,Entire home/apt,3,197,0.5397260273972603,1
+Pergine Valsugana,Entire home/apt,4,265,0.726027397260274,1
+Pinzolo,Entire home/apt,2,265,0.726027397260274,1
+Folgarida,Entire home/apt,4,230,0.6301369863013698,0
+Andalo,Entire home/apt,8,99,0.27123287671232876,0
+Folgarida,Private room,2,217,0.5945205479452055,0
+Canazei,Entire home/apt,4,112,0.30684931506849317,1

@@ -1,0 +1,121 @@
+{
+  "city": "Trentino, Italy",
+  "group": "Class B - Group 5",
+  "n_rows": 350,
+  "clf_base_rate": 0.4943,
+  "clf_threshold": 0.48,
+  "clf_f1": 0.7714,
+  "best_clf_model": "LogisticRegression",
+  "reg_r2": 1.0,
+  "best_reg_model": "LinearRegression",
+  "classification_comparison": {
+    "DummyBaseline": {
+      "threshold": 0.25,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "confusion_matrix": [
+        [
+          35,
+          0
+        ],
+        [
+          35,
+          0
+        ]
+      ]
+    },
+    "LogisticRegression": {
+      "threshold": 0.48,
+      "f1": 0.7714,
+      "precision": 0.7714,
+      "recall": 0.7714,
+      "confusion_matrix": [
+        [
+          27,
+          8
+        ],
+        [
+          8,
+          27
+        ]
+      ]
+    },
+    "DecisionTree": {
+      "threshold": 0.25,
+      "f1": 0.6087,
+      "precision": 0.6176,
+      "recall": 0.6,
+      "confusion_matrix": [
+        [
+          22,
+          13
+        ],
+        [
+          14,
+          21
+        ]
+      ]
+    },
+    "RandomForest": {
+      "threshold": 0.38,
+      "f1": 0.7442,
+      "precision": 0.6275,
+      "recall": 0.9143,
+      "confusion_matrix": [
+        [
+          16,
+          19
+        ],
+        [
+          3,
+          32
+        ]
+      ]
+    },
+    "BU_HistGradientBoosting": {
+      "threshold": 0.26,
+      "f1": 0.6667,
+      "precision": 0.587,
+      "recall": 0.7714,
+      "confusion_matrix": [
+        [
+          16,
+          19
+        ],
+        [
+          8,
+          27
+        ]
+      ]
+    }
+  },
+  "regression_comparison": {
+    "DummyMeanBaseline": {
+      "r2": -0.0315,
+      "mae": 60.01,
+      "rmse": 77.85
+    },
+    "LinearRegression": {
+      "r2": 1.0,
+      "mae": 0.0,
+      "rmse": 0.0
+    },
+    "DecisionTree": {
+      "r2": 0.9984,
+      "mae": 1.69,
+      "rmse": 3.08
+    },
+    "RandomForest": {
+      "r2": 0.9994,
+      "mae": 1.18,
+      "rmse": 1.86
+    },
+    "BU_HistGradientBoosting": {
+      "r2": 0.9631,
+      "mae": 6.79,
+      "rmse": 14.72
+    }
+  },
+  "runtime_seconds": 11.34
+}

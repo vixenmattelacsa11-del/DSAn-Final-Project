@@ -1,0 +1,13 @@
+[
+  "accommodates_num",
+  "bedrooms_num",
+  "bathrooms_num",
+  "amenities_count",
+  "host_tenure_days",
+  "cal_avail_ratio",
+  "cal_mean_price",
+  "cal_min_nights_iqr",
+  "area_feat",
+  "room_type_feat",
+  "property_type_feat"
+]

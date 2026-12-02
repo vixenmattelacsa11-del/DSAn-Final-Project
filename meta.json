@@ -1,0 +1,1041 @@
+{
+  "label_rule": "Restrictive winter = median calendar minimum_nights in Dec-Feb >= median outside Dec-Feb + 2 nights",
+  "snapshot": "2026-09-29",
+  "n_listings": 10237,
+  "n_restrictive": 571,
+  "base_rate": 0.05577805997850933,
+  "mean_winter_avail": 0.5092442447331574,
+  "deployed_classifier": "Logistic Regression (baseline)",
+  "threshold": 0.13,
+  "room_types": [
+    "Entire home/apt",
+    "Private room"
+  ],
+  "property_types": [
+    "Entire rental unit",
+    "Entire condo",
+    "Private room in bed and breakfast",
+    "Entire home",
+    "Entire vacation home",
+    "Room in hotel",
+    "Entire cabin",
+    "Private room in rental unit",
+    "Entire chalet",
+    "Private room in farm stay",
+    "Private room in home",
+    "Entire villa",
+    "Entire serviced apartment",
+    "Entire loft",
+    "Private room in condo"
+  ],
+  "areas": [
+    {
+      "key": "458_108",
+      "n": 1120,
+      "lat": 45.883739884623424,
+      "lon": 10.856049632877902
+    },
+    {
+      "key": "459_108",
+      "n": 603,
+      "lat": 45.9179292193086,
+      "lon": 10.861729089099624
+    },
+    {
+      "key": "464_117",
+      "n": 551,
+      "lat": 46.470546254871564,
+      "lon": 11.758412637006826
+    },
+    {
+      "key": "460_111",
+      "n": 547,
+      "lat": 46.066707381501566,
+      "lon": 11.127556190281235
+    },
+    {
+      "key": "461_107",
+      "n": 493,
+      "lat": 46.153233060760556,
+      "lon": 10.762911991172057
+    },
+    {
+      "key": "462_108",
+      "n": 476,
+      "lat": 46.238785563642274,
+      "lon": 10.83195893645637
+    },
+    {
+      "key": "463_108",
+      "n": 436,
+      "lat": 46.322693421725184,
+      "lon": 10.845794380127328
+    },
+    {
+      "key": "463_116",
+      "n": 390,
+      "lat": 46.351306957076474,
+      "lon": 11.646235798466424
+    },
+    {
+      "key": "464_116",
+      "n": 343,
+      "lat": 46.42797526469582,
+      "lon": 11.681488274696104
+    },
+    {
+      "key": "458_107",
+      "n": 335,
+      "lat": 45.88090693756259,
+      "lon": 10.742646497996024
+    },
+    {
+      "key": "462_114",
+      "n": 327,
+      "lat": 46.287846860958425,
+      "lon": 11.448819852242455
+    },
+    {
+      "key": "460_112",
+      "n": 306,
+      "lat": 46.033738382719434,
+      "lon": 11.25352570553661
+    },
+    {
+      "key": "463_110",
+      "n": 252,
+      "lat": 46.346549999731536,
+      "lon": 11.055623820356542
+    },
+    {
+      "key": "461_110",
+      "n": 248,
+      "lat": 46.16991586322228,
+      "lon": 11.034179165807007
+    },
+    {
+      "key": "462_115",
+      "n": 190,
+      "lat": 46.2866645883193,
+      "lon": 11.53127750950637
+    },
+    {
+      "key": "461_109",
+      "n": 178,
+      "lat": 46.14770251193041,
+      "lon": 10.970790925558155
+    },
+    {
+      "key": "459_112",
+      "n": 174,
+      "lat": 45.958990277799636,
+      "lon": 11.24976232744296
+    },
+    {
+      "key": "460_108",
+      "n": 165,
+      "lat": 46.03537680916662,
+      "lon": 10.861415199022073
+    },
+    {
+      "key": "459_109",
+      "n": 161,
+      "lat": 45.9453401514576,
+      "lon": 10.922861552536425
+    },
+    {
+      "key": "461_112",
+      "n": 142,
+      "lat": 46.140000337299675,
+      "lon": 11.248937681360278
+    },
+    {
+      "key": "464_111",
+      "n": 141,
+      "lat": 46.431622781010134,
+      "lon": 11.138776566172268
+    },
+    {
+      "key": "460_109",
+      "n": 138,
+      "lat": 46.06035298531272,
+      "lon": 10.937898247672853
+    },
+    {
+      "key": "461_118",
+      "n": 136,
+      "lat": 46.17277389112739,
+      "lon": 11.828371132833182
+    },
+    {
+      "key": "458_110",
+      "n": 134,
+      "lat": 45.88128759709095,
+      "lon": 11.0387712925722
+    },
+    {
+      "key": "463_107",
+      "n": 131,
+      "lat": 46.315898610817285,
+      "lon": 10.74638688496083
+    },
+    {
+      "key": "463_109",
+      "n": 127,
+      "lat": 46.361212723190235,
+      "lon": 10.92938186102793
+    },
+    {
+      "key": "460_113",
+      "n": 114,
+      "lat": 46.021519158724935,
+      "lon": 11.32245390046168
+    },
+    {
+      "key": "460_107",
+      "n": 101,
+      "lat": 46.056982195992866,
+      "lon": 10.735061172541377
+    },
+    {
+      "key": "463_111",
+      "n": 91,
+      "lat": 46.35153900521035,
+      "lon": 11.114846320434498
+    },
+    {
+      "key": "462_105",
+      "n": 91,
+      "lat": 46.25966157251794,
+      "lon": 10.587867794529279
+    },
+    {
+      "key": "458_109",
+      "n": 87,
+      "lat": 45.85351481698078,
+      "lon": 10.95558808977018
+    },
+    {
+      "key": "463_106",
+      "n": 84,
+      "lat": 46.35690666489765,
+      "lon": 10.680300037915966
+    },
+    {
+      "key": "462_110",
+      "n": 83,
+      "lat": 46.24058381433934,
+      "lon": 11.060645063639763
+    },
+    {
+      "key": "459_111",
+      "n": 81,
+      "lat": 45.92397365639882,
+      "lon": 11.164566047686451
+    },
+    {
+      "key": "460_114",
+      "n": 81,
+      "lat": 46.06293449648283,
+      "lon": 11.448332365634839
+    },
+    {
+      "key": "460_110",
+      "n": 75,
+      "lat": 46.0648750023888,
+      "lon": 11.048535383692808
+    },
+    {
+      "key": "463_115",
+      "n": 74,
+      "lat": 46.313532706422656,
+      "lon": 11.570785038677135
+    },
+    {
+      "key": "461_111",
+      "n": 73,
+      "lat": 46.1478917874437,
+      "lon": 11.139321047129474
+    },
+    {
+      "key": "460_116",
+      "n": 67,
+      "lat": 46.066020584641386,
+      "lon": 11.627676382855334
+    },
+    {
+      "key": "462_118",
+      "n": 64,
+      "lat": 46.253047118633496,
+      "lon": 11.807697578852755
+    },
+    {
+      "key": "458_106",
+      "n": 59,
+      "lat": 45.884688983885276,
+      "lon": 10.678071434369986
+    },
+    {
+      "key": "459_110",
+      "n": 59,
+      "lat": 45.92695535270103,
+      "lon": 11.055052447377228
+    },
+    {
+      "key": "461_117",
+      "n": 49,
+      "lat": 46.155133416433756,
+      "lon": 11.740422997856202
+    },
+    {
+      "key": "463_114",
+      "n": 48,
+      "lat": 46.30321447145652,
+      "lon": 11.453998434154846
+    },
+    {
+      "key": "461_113",
+      "n": 42,
+      "lat": 46.129765922155606,
+      "lon": 11.314738467362458
+    },
+    {
+      "key": "464_108",
+      "n": 42,
+      "lat": 46.40582909358775,
+      "lon": 10.831916588708436
+    },
+    {
+      "key": "460_115",
+      "n": 38,
+      "lat": 46.071248723957005,
+      "lon": 11.542771320889694
+    },
+    {
+      "key": "457_109",
+      "n": 38,
+      "lat": 45.76600471072617,
+      "lon": 10.941487105244338
+    },
+    {
+      "key": "462_113",
+      "n": 36,
+      "lat": 46.241992083113075,
+      "lon": 11.344535670939445
+    },
+    {
+      "key": "462_112",
+      "n": 33,
+      "lat": 46.219345326597555,
+      "lon": 11.279668162967972
+    },
+    {
+      "key": "459_106",
+      "n": 33,
+      "lat": 45.96670480077125,
+      "lon": 10.6545620010948
+    },
+    {
+      "key": "462_117",
+      "n": 32,
+      "lat": 46.27358140889143,
+      "lon": 11.792022720224658
+    },
+    {
+      "key": "459_107",
+      "n": 31,
+      "lat": 45.914454645354304,
+      "lon": 10.728567221267022
+    }
+  ],
+  "defaults": {
+    "accommodates": 4,
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 1.0,
+    "host_years": 4,
+    "amenity_count": 29
+  },
+  "amenity_flags": [
+    "am_kitchen",
+    "am_wifi",
+    "am_heating",
+    "am_fireplace",
+    "am_parking",
+    "am_ski_in_out",
+    "am_mountain_view",
+    "am_balcony",
+    "am_sauna",
+    "am_pool",
+    "am_washer",
+    "am_dishwasher",
+    "am_pets_allowed",
+    "am_elevator"
+  ],
+  "dash": {
+    "by_room": [
+      {
+        "group": "Entire home/apt",
+        "rate": 0.054,
+        "n": 8854
+      },
+      {
+        "group": "Private room",
+        "rate": 0.067,
+        "n": 1374
+      }
+    ],
+    "by_capacity": [
+      {
+        "group": "1-2 guests",
+        "rate": 0.057,
+        "n": 1612
+      },
+      {
+        "group": "3-4 guests",
+        "rate": 0.056,
+        "n": 4588
+      },
+      {
+        "group": "5-6 guests",
+        "rate": 0.054,
+        "n": 3140
+      },
+      {
+        "group": "7+ guests",
+        "rate": 0.056,
+        "n": 897
+      }
+    ],
+    "by_area": [
+      {
+        "area": "458_108",
+        "lat": 45.88,
+        "lon": 10.86,
+        "n": 1120,
+        "rate": 0.039
+      },
+      {
+        "area": "459_108",
+        "lat": 45.92,
+        "lon": 10.86,
+        "n": 603,
+        "rate": 0.012
+      },
+      {
+        "area": "464_117",
+        "lat": 46.47,
+        "lon": 11.76,
+        "n": 551,
+        "rate": 0.158
+      },
+      {
+        "area": "460_111",
+        "lat": 46.07,
+        "lon": 11.13,
+        "n": 547,
+        "rate": 0.007
+      },
+      {
+        "area": "461_107",
+        "lat": 46.15,
+        "lon": 10.76,
+        "n": 493,
+        "rate": 0.083
+      },
+      {
+        "area": "462_108",
+        "lat": 46.24,
+        "lon": 10.83,
+        "n": 476,
+        "rate": 0.09
+      },
+      {
+        "area": "463_108",
+        "lat": 46.32,
+        "lon": 10.85,
+        "n": 436,
+        "rate": 0.094
+      },
+      {
+        "area": "463_116",
+        "lat": 46.35,
+        "lon": 11.65,
+        "n": 390,
+        "rate": 0.064
+      },
+      {
+        "area": "464_116",
+        "lat": 46.43,
+        "lon": 11.68,
+        "n": 343,
+        "rate": 0.114
+      },
+      {
+        "area": "458_107",
+        "lat": 45.88,
+        "lon": 10.74,
+        "n": 335,
+        "rate": 0.0
+      },
+      {
+        "area": "462_114",
+        "lat": 46.29,
+        "lon": 11.45,
+        "n": 327,
+        "rate": 0.116
+      },
+      {
+        "area": "460_112",
+        "lat": 46.03,
+        "lon": 11.25,
+        "n": 306,
+        "rate": 0.013
+      },
+      {
+        "area": "463_110",
+        "lat": 46.35,
+        "lon": 11.06,
+        "n": 252,
+        "rate": 0.008
+      },
+      {
+        "area": "461_110",
+        "lat": 46.17,
+        "lon": 11.03,
+        "n": 248,
+        "rate": 0.145
+      },
+      {
+        "area": "462_115",
+        "lat": 46.29,
+        "lon": 11.53,
+        "n": 190,
+        "rate": 0.089
+      },
+      {
+        "area": "461_109",
+        "lat": 46.15,
+        "lon": 10.97,
+        "n": 178,
+        "rate": 0.124
+      },
+      {
+        "area": "459_112",
+        "lat": 45.96,
+        "lon": 11.25,
+        "n": 174,
+        "rate": 0.08
+      },
+      {
+        "area": "460_108",
+        "lat": 46.04,
+        "lon": 10.86,
+        "n": 165,
+        "rate": 0.006
+      },
+      {
+        "area": "459_109",
+        "lat": 45.95,
+        "lon": 10.92,
+        "n": 161,
+        "rate": 0.012
+      },
+      {
+        "area": "461_112",
+        "lat": 46.14,
+        "lon": 11.25,
+        "n": 142,
+        "rate": 0.028
+      },
+      {
+        "area": "464_111",
+        "lat": 46.43,
+        "lon": 11.14,
+        "n": 141,
+        "rate": 0.014
+      },
+      {
+        "area": "460_109",
+        "lat": 46.06,
+        "lon": 10.94,
+        "n": 138,
+        "rate": 0.014
+      },
+      {
+        "area": "461_118",
+        "lat": 46.17,
+        "lon": 11.83,
+        "n": 136,
+        "rate": 0.037
+      },
+      {
+        "area": "458_110",
+        "lat": 45.88,
+        "lon": 11.04,
+        "n": 134,
+        "rate": 0.015
+      },
+      {
+        "area": "463_107",
+        "lat": 46.32,
+        "lon": 10.75,
+        "n": 131,
+        "rate": 0.122
+      },
+      {
+        "area": "463_109",
+        "lat": 46.36,
+        "lon": 10.93,
+        "n": 127,
+        "rate": 0.031
+      },
+      {
+        "area": "460_113",
+        "lat": 46.02,
+        "lon": 11.32,
+        "n": 114,
+        "rate": 0.026
+      },
+      {
+        "area": "460_107",
+        "lat": 46.06,
+        "lon": 10.74,
+        "n": 101,
+        "rate": 0.069
+      },
+      {
+        "area": "463_111",
+        "lat": 46.35,
+        "lon": 11.11,
+        "n": 91,
+        "rate": 0.011
+      },
+      {
+        "area": "462_105",
+        "lat": 46.26,
+        "lon": 10.59,
+        "n": 91,
+        "rate": 0.11
+      },
+      {
+        "area": "458_109",
+        "lat": 45.85,
+        "lon": 10.96,
+        "n": 87,
+        "rate": 0.0
+      },
+      {
+        "area": "463_106",
+        "lat": 46.36,
+        "lon": 10.68,
+        "n": 84,
+        "rate": 0.048
+      },
+      {
+        "area": "462_110",
+        "lat": 46.24,
+        "lon": 11.06,
+        "n": 83,
+        "rate": 0.0
+      },
+      {
+        "area": "459_111",
+        "lat": 45.92,
+        "lon": 11.16,
+        "n": 81,
+        "rate": 0.049
+      },
+      {
+        "area": "460_114",
+        "lat": 46.06,
+        "lon": 11.45,
+        "n": 81,
+        "rate": 0.0
+      },
+      {
+        "area": "460_110",
+        "lat": 46.06,
+        "lon": 11.05,
+        "n": 75,
+        "rate": 0.0
+      },
+      {
+        "area": "463_115",
+        "lat": 46.31,
+        "lon": 11.57,
+        "n": 74,
+        "rate": 0.068
+      },
+      {
+        "area": "461_111",
+        "lat": 46.15,
+        "lon": 11.14,
+        "n": 73,
+        "rate": 0.0
+      },
+      {
+        "area": "460_116",
+        "lat": 46.07,
+        "lon": 11.63,
+        "n": 67,
+        "rate": 0.015
+      },
+      {
+        "area": "462_118",
+        "lat": 46.25,
+        "lon": 11.81,
+        "n": 64,
+        "rate": 0.188
+      },
+      {
+        "area": "458_106",
+        "lat": 45.88,
+        "lon": 10.68,
+        "n": 59,
+        "rate": 0.0
+      },
+      {
+        "area": "459_110",
+        "lat": 45.93,
+        "lon": 11.06,
+        "n": 59,
+        "rate": 0.0
+      },
+      {
+        "area": "461_117",
+        "lat": 46.16,
+        "lon": 11.74,
+        "n": 49,
+        "rate": 0.041
+      },
+      {
+        "area": "463_114",
+        "lat": 46.3,
+        "lon": 11.45,
+        "n": 48,
+        "rate": 0.021
+      },
+      {
+        "area": "461_113",
+        "lat": 46.13,
+        "lon": 11.31,
+        "n": 42,
+        "rate": 0.0
+      },
+      {
+        "area": "464_108",
+        "lat": 46.41,
+        "lon": 10.83,
+        "n": 42,
+        "rate": 0.0
+      },
+      {
+        "area": "460_115",
+        "lat": 46.07,
+        "lon": 11.54,
+        "n": 38,
+        "rate": 0.079
+      },
+      {
+        "area": "457_109",
+        "lat": 45.77,
+        "lon": 10.94,
+        "n": 38,
+        "rate": 0.053
+      },
+      {
+        "area": "462_113",
+        "lat": 46.24,
+        "lon": 11.34,
+        "n": 36,
+        "rate": 0.028
+      },
+      {
+        "area": "462_112",
+        "lat": 46.22,
+        "lon": 11.28,
+        "n": 33,
+        "rate": 0.03
+      },
+      {
+        "area": "459_106",
+        "lat": 45.97,
+        "lon": 10.65,
+        "n": 33,
+        "rate": 0.03
+      },
+      {
+        "area": "462_117",
+        "lat": 46.27,
+        "lon": 11.79,
+        "n": 32,
+        "rate": 0.094
+      },
+      {
+        "area": "459_107",
+        "lat": 45.91,
+        "lon": 10.73,
+        "n": 31,
+        "rate": 0.0
+      }
+    ],
+    "winter_gap_counts": {
+      "-5.0": 54,
+      "-4.0": 25,
+      "-3.0": 32,
+      "-2.0": 143,
+      "-1.0": 245,
+      "0.0": 8889,
+      "1.0": 275,
+      "2.0": 247,
+      "3.0": 92,
+      "4.0": 125,
+      "5.0": 34,
+      "6.0": 68,
+      "9.0": 1,
+      "10.0": 7
+    },
+    "importance_clf": {
+      "latitude": 0.1339,
+      "longitude": 0.1323,
+      "area_cell": 0.1205,
+      "amenity_count": 0.0993,
+      "host_years": 0.0899,
+      "property_type": 0.0701,
+      "beds": 0.0481,
+      "accommodates": 0.0454,
+      "bedrooms": 0.0293,
+      "am_pets_allowed": 0.0231
+    },
+    "importance_reg": {
+      "latitude": 0.1159,
+      "longitude": 0.0984,
+      "area_cell": 0.0834,
+      "amenity_count": 0.0828,
+      "rev_days_since_last": 0.065,
+      "host_years": 0.0613,
+      "rev_total": 0.059,
+      "policy_nonwinter_min_nights": 0.0537,
+      "rev_winter_share": 0.0526,
+      "property_type": 0.04
+    },
+    "clf_table": [
+      {
+        "feature set": "attributes",
+        "model": "Dummy (always 'Other')",
+        "threshold": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "F1 tuned": 0.0,
+        "F1 at 0.5": 0.0,
+        "ROC-AUC": 0.5,
+        "PR-AUC": 0.045,
+        "CV PR-AUC (train)": 0.049,
+        "beats baseline?": "-"
+      },
+      {
+        "feature set": "attributes",
+        "model": "Logistic Regression (baseline)",
+        "threshold": 0.13,
+        "precision": 0.125,
+        "recall": 0.317,
+        "F1 tuned": 0.179,
+        "F1 at 0.5": 0.0,
+        "ROC-AUC": 0.721,
+        "PR-AUC": 0.099,
+        "CV PR-AUC (train)": 0.113,
+        "beats baseline?": "-"
+      },
+      {
+        "feature set": "attributes",
+        "model": "Decision Tree",
+        "threshold": 0.49,
+        "precision": 0.118,
+        "recall": 0.122,
+        "F1 tuned": 0.12,
+        "F1 at 0.5": 0.12,
+        "ROC-AUC": 0.54,
+        "PR-AUC": 0.054,
+        "CV PR-AUC (train)": 0.065,
+        "beats baseline?": "no"
+      },
+      {
+        "feature set": "attributes",
+        "model": "Random Forest",
+        "threshold": 0.13,
+        "precision": 0.095,
+        "recall": 0.22,
+        "F1 tuned": 0.133,
+        "F1 at 0.5": 0.0,
+        "ROC-AUC": 0.659,
+        "PR-AUC": 0.076,
+        "CV PR-AUC (train)": 0.103,
+        "beats baseline?": "no"
+      },
+      {
+        "feature set": "attributes + reviews",
+        "model": "Logistic Regression (baseline)",
+        "threshold": 0.06,
+        "precision": 0.091,
+        "recall": 0.549,
+        "F1 tuned": 0.156,
+        "F1 at 0.5": 0.0,
+        "ROC-AUC": 0.704,
+        "PR-AUC": 0.088,
+        "CV PR-AUC (train)": 0.113,
+        "beats baseline?": "-"
+      },
+      {
+        "feature set": "attributes + reviews",
+        "model": "Decision Tree",
+        "threshold": 0.5,
+        "precision": 0.032,
+        "recall": 0.037,
+        "F1 tuned": 0.034,
+        "F1 at 0.5": 0.034,
+        "ROC-AUC": 0.493,
+        "PR-AUC": 0.044,
+        "CV PR-AUC (train)": 0.06,
+        "beats baseline?": "no"
+      },
+      {
+        "feature set": "attributes + reviews",
+        "model": "Random Forest",
+        "threshold": 0.08,
+        "precision": 0.097,
+        "recall": 0.463,
+        "F1 tuned": 0.16,
+        "F1 at 0.5": 0.0,
+        "ROC-AUC": 0.703,
+        "PR-AUC": 0.111,
+        "CV PR-AUC (train)": 0.11,
+        "beats baseline?": "yes"
+      },
+      {
+        "feature set": "attributes + host portfolio",
+        "model": "Logistic Regression (baseline)",
+        "threshold": 0.05,
+        "precision": 0.083,
+        "recall": 0.622,
+        "F1 tuned": 0.147,
+        "F1 at 0.5": 0.0,
+        "ROC-AUC": 0.722,
+        "PR-AUC": 0.102,
+        "CV PR-AUC (train)": 0.109,
+        "beats baseline?": "-"
+      },
+      {
+        "feature set": "attributes + host portfolio",
+        "model": "Decision Tree",
+        "threshold": 0.5,
+        "precision": 0.081,
+        "recall": 0.085,
+        "F1 tuned": 0.083,
+        "F1 at 0.5": 0.083,
+        "ROC-AUC": 0.52,
+        "PR-AUC": 0.048,
+        "CV PR-AUC (train)": 0.063,
+        "beats baseline?": "no"
+      },
+      {
+        "feature set": "attributes + host portfolio",
+        "model": "Random Forest",
+        "threshold": 0.08,
+        "precision": 0.08,
+        "recall": 0.378,
+        "F1 tuned": 0.132,
+        "F1 at 0.5": 0.0,
+        "ROC-AUC": 0.675,
+        "PR-AUC": 0.076,
+        "CV PR-AUC (train)": 0.105,
+        "beats baseline?": "no"
+      }
+    ],
+    "reg_table": [
+      {
+        "feature set": "attributes + reviews + policy",
+        "model": "Dummy (mean)",
+        "R2": -0.0,
+        "MAE": 0.382,
+        "RMSE": 0.41,
+        "CV R2 (train)": -0.013
+      },
+      {
+        "feature set": "attributes + reviews + policy",
+        "model": "Linear Regression (baseline)",
+        "R2": 0.066,
+        "MAE": 0.358,
+        "RMSE": 0.396,
+        "CV R2 (train)": 0.026
+      },
+      {
+        "feature set": "attributes + reviews + policy",
+        "model": "Decision Tree",
+        "R2": -0.728,
+        "MAE": 0.401,
+        "RMSE": 0.539,
+        "CV R2 (train)": -0.737
+      },
+      {
+        "feature set": "attributes + reviews + policy",
+        "model": "Random Forest",
+        "R2": 0.122,
+        "MAE": 0.338,
+        "RMSE": 0.384,
+        "CV R2 (train)": 0.096
+      },
+      {
+        "feature set": "attributes",
+        "model": "Random Forest",
+        "R2": 0.044,
+        "MAE": 0.352,
+        "RMSE": 0.401,
+        "CV R2 (train)": 0.027
+      },
+      {
+        "feature set": "attributes + host portfolio",
+        "model": "Random Forest",
+        "R2": 0.054,
+        "MAE": 0.346,
+        "RMSE": 0.399,
+        "CV R2 (train)": 0.029
+      },
+      {
+        "feature set": "attributes + reviews",
+        "model": "Random Forest",
+        "R2": 0.098,
+        "MAE": 0.343,
+        "RMSE": 0.389,
+        "CV R2 (train)": 0.072
+      }
+    ],
+    "leak_table": [
+      {
+        "split": "random split (host leakage)",
+        "PR-AUC": 0.627,
+        "ROC-AUC": 0.882,
+        "best F1 on test": 0.629
+      },
+      {
+        "split": "host split (honest for new hosts)",
+        "PR-AUC": 0.076,
+        "ROC-AUC": 0.659,
+        "best F1 on test": 0.158
+      }
+    ],
+    "scale_table": [
+      {
+        "method": "naive read_csv (all at once)",
+        "seconds": 1.8,
+        "data held in RAM at one time (MB)": 497
+      },
+      {
+        "method": "chunked aggregation (500k rows)",
+        "seconds": 10.5,
+        "data held in RAM at one time (MB)": 41
+      }
+    ]
+  },
+  "sklearn_version": "1.7.2"
+}
